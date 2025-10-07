@@ -1,0 +1,18 @@
+
+[
+{
+    "platillo":"patacones",
+    "tipo":"entrada",
+    "precio":15000
+},
+{
+    "platillo":"cazuela de mariscos",
+    "tipo":"fuerte",
+    "precio":60000
+},
+{
+    "platillo":"tarta de queso",
+    "tipo":"postre",
+    "precio":10000
+}
+]
